@@ -10,6 +10,8 @@ for f in _src/body-*.html; do
   title=$(sed -n '1s/^<!--title:\(.*\)-->$/\1/p' "$f")
   desc=$(sed -n  '2s/^<!--desc:\(.*\)-->$/\1/p'  "$f")
   canon=$(sed -n '3s/^<!--canon:\(.*\)-->$/\1/p' "$f")
+  ogimg=$(sed -n '4s/^<!--image:\(.*\)-->$/\1/p' "$f")
+  start=4; [ -n "$ogimg" ] && start=5 || ogimg="/logo.svg"
   [ -n "$title" ] && [ -n "$desc" ] && [ -n "$canon" ] || { echo "MISSING META in $f"; exit 1; }
   {
     echo '<!doctype html>'
@@ -25,7 +27,7 @@ for f in _src/body-*.html; do
     echo "        <meta property=\"og:description\" content=\"${desc}\">"
     echo '        <meta property="og:type" content="website">'
     echo "        <meta property=\"og:url\" content=\"${SITE}${canon}\">"
-    echo "        <meta property=\"og:image\" content=\"${SITE}/logo.svg\">"
+    echo "        <meta property=\"og:image\" content=\"${SITE}${ogimg}\">"
     echo '        <meta name="twitter:card" content="summary_large_image">'
     cat _src/_chrome-head.part
     echo '        <link rel="stylesheet" href="/style.css?v=20261113">'
@@ -34,7 +36,7 @@ for f in _src/body-*.html; do
     echo '    <body class="page-body inner-page">'
     cat _src/_header.part
     echo '<main>'
-    tail -n +4 "$f"
+    tail -n +$start "$f"
     echo '</main>'
     cat _src/_footer.part
     echo '    </body>'
