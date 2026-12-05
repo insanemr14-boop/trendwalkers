@@ -66,7 +66,6 @@ body {
     font-weight: 400;
     font-size: clamp(1rem, 0.9286rem + 0.3571vw, 1.25rem);
     color: var(--white-color);
-    cursor: none;
     overflow-x: hidden;
 }
 

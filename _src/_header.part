@@ -1,26 +1,3 @@
-<div class="cursor-block">
-            <div class="cursor__ball cursor__ball--big"><svg height="30" width="30"><circle cx="15" cy="15" r="12" stroke-width="0"></circle></svg> </div>
-            <div class="cursor__ball cursor__ball--small"><svg height="10" width="10"><circle cx="5" cy="5" r="4" stroke-width="0"></circle></svg></div>
-        </div>
-
-        <header class="site-header" id="mainNavigation">
-            <div class="header-top">
-                <div class="container">
-                    <div class="row gy-2 gy-lg-0 align-items-center justify-content-between">
-                        <div class="col-lg-6 col-md-6 justify-content-center justify-content-md-start">
-                            <div class="mail-link">
-                                <i class="fa-solid fa-envelope"></i>
-                                <a class="text-white" href="mailto:trendwalkers.chd@gmail.com">trendwalkers.chd@gmail.com</a>
-                            </div>
-                        </div>
-                        <div class="col-lg-6 col-md-6 d-flex justify-content-center justify-content-md-end">
-                            <a href="/contact" class="text-white phone-link">
-                                <i class="fa-solid fa-paper-plane"></i>
-                                <span>Contact us</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
             </div>
             <div class="navigation-block">
                 <div class="container">

@@ -1,4 +1,4 @@
-# Image credits — Trend Walkers
+# Image credits: Trend Walkers
 
 All nine photographs are real photography sourced from Unsplash and Pexels.
 Both licences permit commercial use, modification, and redistribution **without
@@ -15,11 +15,11 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
 ## hero.jpg
 
 - **Shows:** Five people working around a heavy wooden table with laptops in a
-  pine-panelled room, low afternoon light from the windows. Candid — backs of
+  pine-panelled room, low afternoon light from the windows. Candid: backs of
   heads, headphones, code on a screen.
 - **Source:** Unsplash
 - **Source URL:** https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=72&fm=jpg&fit=crop
-- **Photographer:** Not determined — see note below
+- **Photographer:** Not determined: see note below
 - **Licence:** Unsplash Licence (free for commercial use, no attribution required)
 
 ## strategy.jpg
@@ -28,7 +28,7 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
   while colleagues work at a white table with laptops and notebooks.
 - **Source:** Unsplash
 - **Source URL:** https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000&q=75&fm=jpg&fit=crop
-- **Photographer:** Not determined — see note below
+- **Photographer:** Not determined: see note below
 - **Licence:** Unsplash Licence
 
 ## search.jpg
@@ -37,7 +37,7 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
   second monitor blurred behind, shallow depth of field.
 - **Source:** Unsplash
 - **Source URL:** https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1000&q=75&fm=jpg&fit=crop
-- **Photographer:** Not determined — see note below
+- **Photographer:** Not determined: see note below
 - **Licence:** Unsplash Licence
 
 ## social.jpg
@@ -52,7 +52,7 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
 
 ## linkedin.jpg
 
-- **Shows:** Two women in genuine conversation across a desk — laptop, coffee
+- **Shows:** Two women in genuine conversation across a desk: laptop, coffee
   cup, vintage film camera, colour swatches, trailing plants, warm textured wall.
 - **Source:** Pexels
 - **Source URL:** https://images.pexels.com/photos/36765613/pexels-photo-36765613.jpeg?auto=compress&cs=tinysrgb&w=1000
@@ -66,7 +66,7 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
   working co-working office, warm wooden door and desks behind, daylight.
 - **Source:** Unsplash
 - **Source URL:** https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1000&q=75&fm=jpg&fit=crop
-- **Photographer:** Not determined — see note below
+- **Photographer:** Not determined: see note below
 - **Licence:** Unsplash Licence
 
 ## mobile.jpg
@@ -91,7 +91,7 @@ compressed locally with `jpegoptim --strip-all` (all EXIF/XMP/IPTC removed).
 
 ## reels.jpg
 
-- **Shows:** A two-person film crew on an outdoor set — cinema camera on a
+- **Shows:** A two-person film crew on an outdoor set: cinema camera on a
   slider, large softbox, a second operator rigging a light on a C-stand, palms
   and hedge behind, late afternoon sun.
 - **Source:** Pexels

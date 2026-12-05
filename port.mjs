@@ -13,11 +13,11 @@ head=head.replace(/\s*<meta name="google-site-verification"[^>]*>/,'')
 // --- our head: title, meta, canonical, real schema --------------------------
 const SITE='https://trendwalkers.dpdns.org';
 const META=`
-        <title>Trend Walkers — Digital Marketing, SEO &amp; App Development Agency</title>
+        <title>Trend Walkers: Digital Marketing, SEO &amp; App Development Agency</title>
         <meta name="description" content="Trend Walkers is a full-service digital agency: SEO, social media management, LinkedIn marketing, web and app development, graphic design and reel editing.">
         <link rel="canonical" href="${SITE}/">
-        <meta property="og:title" content="Trend Walkers — Digital Marketing, SEO &amp; App Development Agency">
-        <meta property="og:description" content="SEO, social media, LinkedIn marketing, web and app development, design and reel editing — one team.">
+        <meta property="og:title" content="Trend Walkers: Digital Marketing, SEO &amp; App Development Agency">
+        <meta property="og:description" content="SEO, social media, LinkedIn marketing, web and app development, design and reel editing: one team.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="${SITE}/">
         <meta property="og:image" content="${SITE}/logo.svg">
@@ -40,7 +40,7 @@ const FORM=`<form class="tw-form" id="brief" novalidate>
                                         <input type="email" id="f-email" placeholder="Email address" required autocomplete="email">
                                         <input type="tel" id="f-phone" placeholder="Phone / WhatsApp" autocomplete="tel">
                                         <select id="f-service">
-                                            <option>Not sure — advise me</option><option>SEO</option>
+                                            <option>Not sure: advise me</option><option>SEO</option>
                                             <option>Social Media Management</option><option>LinkedIn Marketing</option>
                                             <option>Digital Marketing / Ads</option><option>Web Development</option>
                                             <option>Web App Development</option><option>Android &amp; iOS App</option>
