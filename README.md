@@ -1,4 +1,4 @@
-# Trend Walkers — trendwalkers.dpdns.org
+# Trend Walkers — trendwalkers.in
 
 Static marketing site. No framework, no build dependencies.
 

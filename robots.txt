@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_src/
 
-Sitemap: https://trendwalkers.dpdns.org/sitemap.xml
+Sitemap: https://trendwalkers.in/sitemap.xml

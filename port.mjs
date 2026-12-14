@@ -11,7 +11,7 @@ head=head.replace(/\s*<meta name="google-site-verification"[^>]*>/,'')
          .replace(/\s*<script type="application\/ld\+json">\{[\s\S]*?aggregateRating[\s\S]*?<\/script>/,'');
 
 // --- our head: title, meta, canonical, real schema --------------------------
-const SITE='https://trendwalkers.dpdns.org';
+const SITE='https://trendwalkers.in';
 const META=`
         <title>Trend Walkers: Digital Marketing, SEO &amp; App Development Agency</title>
         <meta name="description" content="Trend Walkers is a full-service digital agency: SEO, social media management, LinkedIn marketing, web and app development, graphic design and reel editing.">
